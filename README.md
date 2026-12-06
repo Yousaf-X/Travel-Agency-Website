@@ -4,6 +4,9 @@
 ## Project Description
 This is a Travel Agency Website developed as my first web development project. The website is designed to provide information about travel destinations and help users explore travel-related services through a simple and attractive interface.
 
+## Project Type
+University Project - Fall 2026
+
 ## Technologies Used
 - HTML – Used to create the structure of the website.
 - CSS – Used to design and style the website.
